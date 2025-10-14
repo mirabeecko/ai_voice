@@ -1,0 +1,19 @@
+# AI Agent Requirements
+
+# Core AI
+openai>=1.0.0
+anthropic>=0.18.0
+
+# Voice
+pydub>=0.25.1
+speechrecognition>=3.10.0
+gtts>=2.5.0
+pyaudio>=0.2.13
+
+# Messaging APIs
+twilio>=8.0.0
+requests>=2.31.0
+
+# Utils
+python-dotenv>=1.0.0
+flask>=3.0.0
